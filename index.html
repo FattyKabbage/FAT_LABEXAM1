@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Identity Cipher Laboratory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Student Identity Cipher</h2>
+        
+        <!-- input  -->
+        <div class="input-group">
+            <label for="fullName">Full Name:</label>
+            <input type="text" id="fullName" placeholder="e.g., Fatty">
+        </div>
+
+        <div class="input-group">
+            <label for="yearLevel">Year Level:</label>
+            <input type="number" id="yearLevel" placeholder="e.g., 3" min="1" max="4">
+        </div>
+
+        <div class="input-group">
+            <label for="course">Course:</label>
+            <input type="text" id="course" placeholder="e.g., BSIT">
+        </div>
+
+        <div class="input-group">
+            <label for="keyN">Key N (Shift 1-25):</label>
+            <input type="number" id="keyN" value="3" min="1" max="25">
+        </div>  
+
+        <!--Buttons -->
+        <div class="button-group">
+            <button onclick="handleEncrypt()">Encrypt</button>
+            <button onclick="handleDecrypt()">Decrypt</button>
+        </div>
+
+        <!-- Output  -->
+        <div class="output-box">
+            <strong>Combined Plaintext:</strong>
+            <span id="combinedPlaintext">-</span>
+        </div>
+
+        <div class="output-box">
+            <strong>Cypher Text:</strong>
+            <span id="outputResult">-</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
